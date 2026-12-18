@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вершина — Горные туры и походы</title>
+
+    <!-- Метатеги по Яндекс.Вордстат -->
+    <meta name="description" content="Горные туры, походы в горы и треккинг с опытными гидами. Подберите маршрут выходного дня или многодневное восхождение. Бронируйте онлайн!">
+    <meta name="keywords" content="горные туры, походы в горы, треккинг, восхождение в горы, туристические маршруты, активный отдых в горах">
+
+    <!-- Фавикон (SVG) -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-wrapper">
+
+    <!-- Верхняя панель (как на прототипе) -->
+    <header class="top-bar">
+        <div class="logo">
+            <i class="fa-solid fa-mountain-sun"></i>
+            <span>Вершина</span>
+        </div>
+        <nav class="top-nav" aria-label="Главное меню">
+            <a href="#tours">Туры</a>
+            <a href="#about">О нас</a>
+            <a href="#contact">Контакты</a>
+        </nav>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="main-content">
+
+        <!-- Баннер с горами (иллюстрация из прототипа) -->
+        <section class="hero-banner" aria-label="Баннер">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+                 alt="Панорама горных вершин" class="hero-img">
+        </section>
+
+        <!-- Текстовый блок + кнопка read... -->
+        <section class="intro-block" id="about">
+            <h1>Покорите новые вершины вместе с нами</h1>
+            <p>Мы организуем безопасные походы в горы для новичков и опытных путешественников. Опытные гиды, продуманные маршруты и незабываемые виды ждут вас.</p>
+            <p>Выбирайте тур выходного дня или многодневное восхождение — всё снаряжение и трансфер включены в стоимость.</p>
+            <button class="read-btn" id="readMoreBtn">read...</button>
+        </section>
+
+        <!-- Сетка 2x2 (4 карточки как на прототипе) -->
+        <section class="cards-grid" id="tours" aria-label="Популярные туры">
+            <article class="card card-blue">
+                <i class="fa-solid fa-person-hiking card-icon"></i>
+                <h2>Треккинг выходного дня</h2>
+                <p>Лёгкие маршруты для знакомства с горами.</p>
+            </article>
+
+            <article class="card card-blue">
+                <i class="fa-solid fa-campground card-icon"></i>
+                <h2>Походы с палатками</h2>
+                <p>Ночёвки у костра и звёздное небо над головой.</p>
+            </article>
+
+            <article class="card card-green">
+                <i class="fa-solid fa-mountain card-icon"></i>
+                <h2>Восхождения 3000+</h2>
+                <p>Маршруты средней и высокой сложности с гидом.</p>
+            </article>
+
+            <article class="card card-green">
+                <i class="fa-solid fa-camera-retro card-icon"></i>
+                <h2>Фототуры в горы</h2>
+                <p>Лучшие рассветы и локации для ваших снимков.</p>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Нижняя панель (как на прототипе) -->
+    <footer class="bottom-bar" id="contact">
+        <span class="footer-note">© 2026 Вершина</span>
+        <div class="footer-icons">
+            <a href="#" aria-label="ВКонтакте"><i class="fa-brands fa-vk"></i></a>
+            <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
